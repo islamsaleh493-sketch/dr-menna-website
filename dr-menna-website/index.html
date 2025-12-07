@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>د/ منه شريف - طب وجراحة الفم والأسنان</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <i class="fa-solid fa-tooth" style="font-size: 2rem;"></i>
+                    <div style="display: flex; flex-direction: column;">
+                        <span style="font-size: 1.4rem;">د/ منه شريف</span>
+                        <span style="font-size: 0.8rem; font-weight: 400; color: var(--text-light);">Dental Care</span>
+                    </div>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home" data-i18n="home">الرئيسية</a></li>
+                    <li><a href="#about" data-i18n="about">من نحن</a></li>
+                    <li><a href="#services" data-i18n="services">خدماتنا</a></li>
+                    <li><a href="#contact" data-i18n="contact">اتصل بنا</a></li>
+                </ul>
+                <div style="display: flex; align-items: center; gap: 10px;">
+                    <button id="lang-btn" class="lang-btn">English</button>
+                    <a href="#contact" class="btn" data-i18n="bookBtn">احجز موعدك</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 data-i18n="heroTitle">ابتسامتك المشرقة <br>تبدأ من هنا</h1>
+                    <p data-i18n="heroDesc">عيادة د/ منه شريف لطب وجراحة الفم والأسنان. أحدث التقنيات لراحة وجمال
+                        أسنانك.</p>
+                    <div class="hero-btns">
+                        <a href="#contact" class="btn" data-i18n="contactBtn">تواصل معنا</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?q=80&w=1200&auto=format&fit=crop"
+                        alt="Bright Smile">
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="services">
+            <div class="container">
+                <div class="section-title">
+                    <h2 data-i18n="servicesTitle">خدماتنا المتميزة</h2>
+                    <p data-i18n="servicesDesc">نقدم رعاية متكاملة لأسنانك بأحدث الأجهزة والتقنيات</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <img src="complete_dentures.png" alt="Elderly Smile" class="service-img">
+                        <h3 data-i18n="service1">طقم كامل متحرك</h3>
+                        <p data-i18n="service1Desc">تركيبات متحركة عالية الجودة لتعويض الأسنان المفقودة واستعادة
+                            الابتسامة.</p>
+                    </div>
+                    <div class="service-card">
+                        <img src="amalgam_filling.png" alt="Dental Filling Tools" class="service-img">
+                        <h3 data-i18n="service2">حشو بلاتيني فضي</h3>
+                        <p data-i18n="service2Desc">حشوات بلاتينية متينة تدوم طويلاً وتعالج التسوس بكفاءة عالية.</p>
+                    </div>
+                    <div class="service-card">
+                        <img src="laser_filling.png" alt="Laser Curing" class="service-img">
+                        <h3 data-i18n="service3">حشو أبيض ليزر</h3>
+                        <p data-i18n="service3Desc">حشوات تجميلية بلون الأسنان الطبيعي باستخدام تقنية الليزر الحديثة.
+                        </p>
+                    </div>
+                    <div class="service-card">
+                        <img src="teeth_whitening.png" alt="Teeth Whitening" class="service-img">
+                        <h3 data-i18n="service5">تبييض الأسنان</h3>
+                        <p data-i18n="service5Desc">احصل على ابتسامة ناصعة البياض باستخدام أحدث تقنيات تبييض الأسنان.
+                        </p>
+                    </div>
+                    <div class="service-card">
+                        <img src="root_canal.png" alt="Root Canal" class="service-img">
+                        <h3 data-i18n="service6">علاج الجذور</h3>
+                        <p data-i18n="service6Desc">علاج عصب دقيق وغير مؤلم للحفاظ على أسنانك الطبيعية.</p>
+                    </div>
+                    <div class="service-card">
+                        <img src="pediatric_dentistry.png" alt="Pediatric Dentistry" class="service-img">
+                        <h3 data-i18n="service7">طب أسنان الأطفال</h3>
+                        <p data-i18n="service7Desc">رعاية خاصة ولطيفة لأسنان أطفالك مع جو مرح وغير مخيف.</p>
+                    </div>
+                    <div class="service-card">
+                        <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=400&auto=format&fit=crop"
+                            alt="Expert Dentist" class="service-img">
+                        <h3 data-i18n="service4">إشراف طبي متميز</h3>
+                        <p data-i18n="service4Desc">تحت اشراف معيدين ودكاترة بكلية طب الاسنان جامعة طنطا.</p>
+                    </div>
+                    <div class="service-card">
+                        <img src="dental_implant.png" alt="Dental Implant Model" class="service-img">
+                        <h3 data-i18n="service8">زراعة الأسنان</h3>
+                        <p data-i18n="service8Desc">حلول دائمة لتعويض الأسنان المفقودة بجودة عالية.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?q=80&w=800&auto=format&fit=crop"
+                        alt="Dental Clinic Interior" style="width: 100%; border-radius: 20px;">
+                </div>
+                <div class="about-content">
+                    <h2 data-i18n="aboutTitle">لماذا تختار عيادتنا؟</h2>
+                    <p data-i18n="aboutDesc">نحرص في عيادة د/ منه شريف على تقديم أفضل خدمة طبية في جو من الراحة والتعقيم
+                        العالي.</p>
+                    <ul style="margin-top: 20px; display: flex; flex-direction: column; gap: 15px;">
+                        <li><i class="fa-solid fa-check-circle" style="color: var(--primary-color);"></i> تعقيم بأحدث
+                            الأجهزة (Autoclave Class B)</li>
+                        <li><i class="fa-solid fa-check-circle" style="color: var(--primary-color);"></i> فريق طبي متخصص
+                            من جامعة طنطا</li>
+                        <li><i class="fa-solid fa-check-circle" style="color: var(--primary-color);"></i> استخدام خامات
+                            مستوردة عالية الجودة</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="section-title">
+                    <h2 data-i18n="contactTitle">تواصل معنا</h2>
+                    <p data-i18n="contactDesc">نحن هنا للرد على استفساراتكم وحجز مواعيدكم</p>
+                </div>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fa-brands fa-whatsapp" style="color: #25d366; font-size: 2rem;"></i>
+                        <span>01066265435</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-solid fa-location-dot" style="color: var(--primary-color); font-size: 2rem;"></i>
+                        <span data-i18n="address">طنطا، الغربية</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container"
+            style="text-align: center; padding: 20px; color: var(--text-light); border-top: 1px solid #e2e8f0; margin-top: 50px;">
+            <p data-i18n="rights">جميع الحقوق محفوظة &copy; 2024 د/ منه شريف</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/201066265435" class="whatsapp-float" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
